@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D0D12"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADITYA'S ASSISTANT"
+        android:textColor="#00E5FF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap MIC &amp; speak..."
+        android:textColor="#888899"
+        android:textSize="14sp"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:id="@+id/tvUserCommand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginTop="50dp"
+        android:minHeight="60dp" />
+
+    <TextView
+        android:id="@+id/tvAssistantReply"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Taiyaar hoon Aditya. Koi bhi kaam bolo!"
+        android:textColor="#00FFAB"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnMic"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:text="MIC"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#0D0D12"
+        android:backgroundTint="#00E5FF"
+        android:layout_marginBottom="40dp" />
+</LinearLayout>
